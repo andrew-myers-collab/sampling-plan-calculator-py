@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "oc",
+  "--n",
+  "5",
+  "--c",
+  "9"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: c must be less than n, got c=9, n=5\n"
+}

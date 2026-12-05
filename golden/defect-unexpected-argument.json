@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "points",
+  "50",
+  "--c",
+  "1"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: unexpected argument: 50\n"
+}

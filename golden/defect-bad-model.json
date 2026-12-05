@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "50",
+  "--c",
+  "1",
+  "--model",
+  "bogus"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: model must be one of binomial, poisson, hypergeometric, got bogus\n"
+}

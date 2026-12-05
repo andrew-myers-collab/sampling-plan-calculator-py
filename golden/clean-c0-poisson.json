@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "0.02",
+  "--confidence",
+  "0.9",
+  "--model",
+  "poisson",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"p\":0.02,\"confidence\":0.9,\"model\":\"poisson\",\"lotSize\":null,\"n\":116}\n",
+ "stderr": ""
+}

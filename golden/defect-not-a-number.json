@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "abc",
+  "--confidence",
+  "0.9"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: --p must be a number, got abc\n"
+}

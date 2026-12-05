@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "50",
+  "--c"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: missing value for --c\n"
+}

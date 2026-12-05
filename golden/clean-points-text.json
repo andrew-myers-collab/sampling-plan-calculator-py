@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "50",
+  "--c",
+  "1"
+ ],
+ "exit": 0,
+ "stdout": "AQL point (Pa 0.95)   0.007154\nIndifference (Pa 0.5)   0.033340\nLTPD point (Pa 0.1)  0.075581\n",
+ "stderr": ""
+}

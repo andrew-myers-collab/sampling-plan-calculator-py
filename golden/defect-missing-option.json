@@ -1,0 +1,10 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "0.05"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: missing required option --confidence\n"
+}

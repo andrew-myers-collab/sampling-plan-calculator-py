@@ -1,0 +1,17 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "0.05",
+  "--confidence",
+  "0.95",
+  "--model",
+  "hypergeometric",
+  "--lot",
+  "200",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"p\":0.05,\"confidence\":0.95,\"model\":\"hypergeometric\",\"lotSize\":200,\"n\":51}\n",
+ "stderr": ""
+}

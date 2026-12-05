@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "50",
+  "--c",
+  "1",
+  "--lot",
+  "40"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: n must not exceed lotSize, got n=50, lotSize=40\n"
+}

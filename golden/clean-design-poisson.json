@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "design",
+  "--p1",
+  "0.01",
+  "--p2",
+  "0.05",
+  "--model",
+  "poisson",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"plan\":{\"n\":134,\"c\":3,\"model\":\"poisson\",\"lotSize\":null},\"p1\":0.01,\"p2\":0.05,\"alpha\":0.05,\"beta\":0.1,\"paAtP1\":0.952809,\"paAtP2\":0.098808}\n",
+ "stderr": ""
+}

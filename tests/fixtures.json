@@ -1,0 +1,26 @@
+{
+  "source": "computed in Python 3 with math.comb by the spec writer, 2026-12-02",
+  "binomialPa": [
+    { "n": 50, "c": 1, "p": 0.02, "pa": 0.735771 },
+    { "n": 80, "c": 2, "p": 0.01, "pa": 0.953447 }
+  ],
+  "poissonPa": [
+    { "n": 50, "c": 1, "p": 0.02, "pa": 0.735759 }
+  ],
+  "hypergeometricPa": [
+    { "N": 100, "D": 5, "n": 10, "c": 0, "pa": 0.583752 },
+    { "N": 500, "D": 10, "n": 50, "c": 1, "pa": 0.736503 }
+  ],
+  "zeroAcceptanceN": [
+    { "p": 0.01, "confidence": 0.95, "model": "binomial", "n": 299 },
+    { "p": 0.05, "confidence": 0.95, "model": "binomial", "n": 59 },
+    { "p": 0.10, "confidence": 0.90, "model": "binomial", "n": 22 },
+    { "p": 0.05, "confidence": 0.95, "model": "hypergeometric", "lotSize": 200, "n": 51 }
+  ],
+  "designPlan": [
+    { "p1": 0.01, "p2": 0.05, "alpha": 0.05, "beta": 0.10, "n": 132, "c": 3 },
+    { "p1": 0.005, "p2": 0.03, "alpha": 0.05, "beta": 0.10, "n": 221, "c": 3 }
+  ],
+  "planPoints": { "n": 50, "c": 1, "aql": 0.007154, "indifference": 0.033340, "ltpd": 0.075581, "tolerance": 1e-5 },
+  "aoql": { "n": 50, "c": 1, "lotSize": 1000, "aoql": 0.015863, "atP": 0.0318, "tolerance": 1e-4 }
+}

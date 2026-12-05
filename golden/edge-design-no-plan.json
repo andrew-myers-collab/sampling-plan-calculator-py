@@ -1,0 +1,16 @@
+{
+ "argv": [
+  "design",
+  "--p1",
+  "0.01",
+  "--p2",
+  "0.02",
+  "--model",
+  "hypergeometric",
+  "--lot",
+  "20"
+ ],
+ "exit": 1,
+ "stdout": "",
+ "stderr": "no plan found within nMax and cMax\n"
+}

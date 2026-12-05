@@ -1,0 +1,5 @@
+# Synthetic example runs. The original takes arguments only, so there are no input files.
+python -m samplingplan c0 --p 0.05 --confidence 0.95
+python -m samplingplan design --p1 0.01 --p2 0.05 --json
+python -m samplingplan oc --n 50 --c 1 --lot 1000 --steps 8
+python -m samplingplan points --n 50 --c 1 --json

@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "5",
+  "--c",
+  "1",
+  "--bogus",
+  "2"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: unknown option: --bogus\n"
+}

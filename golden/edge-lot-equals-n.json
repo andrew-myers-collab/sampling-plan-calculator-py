@@ -1,0 +1,17 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "20",
+  "--c",
+  "1",
+  "--model",
+  "hypergeometric",
+  "--lot",
+  "20",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"plan\":{\"n\":20,\"c\":1,\"model\":\"hypergeometric\",\"lotSize\":20},\"alpha\":0.05,\"beta\":0.1,\"aql\":0.1,\"indifference\":0.1,\"ltpd\":0.1}\n",
+ "stderr": ""
+}

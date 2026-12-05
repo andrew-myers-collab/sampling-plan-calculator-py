@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "5.5",
+  "--c",
+  "1"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: --n must be an integer, got 5.5\n"
+}

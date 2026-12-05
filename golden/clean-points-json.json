@@ -1,0 +1,13 @@
+{
+ "argv": [
+  "points",
+  "--n",
+  "50",
+  "--c",
+  "1",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"plan\":{\"n\":50,\"c\":1,\"model\":\"binomial\",\"lotSize\":null},\"alpha\":0.05,\"beta\":0.1,\"aql\":0.007154,\"indifference\":0.03334,\"ltpd\":0.075581}\n",
+ "stderr": ""
+}

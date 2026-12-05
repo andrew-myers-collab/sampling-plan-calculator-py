@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "1.5",
+  "--confidence",
+  "0.9"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: p must be in (0, 1), got 1.5\n"
+}

@@ -1,0 +1,6 @@
+{
+ "argv": [],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "usage: node cli.js <c0|design|oc|points> [options] [--json]\n"
+}

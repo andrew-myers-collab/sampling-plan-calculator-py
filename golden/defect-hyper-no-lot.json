@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "0.05",
+  "--confidence",
+  "0.95",
+  "--model",
+  "hypergeometric"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: lotSize is required for the hypergeometric model\n"
+}

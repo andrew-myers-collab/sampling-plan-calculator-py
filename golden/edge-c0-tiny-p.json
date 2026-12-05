@@ -1,0 +1,13 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "1e-7",
+  "--confidence",
+  "0.99",
+  "--json"
+ ],
+ "exit": 0,
+ "stdout": "{\"p\":1e-7,\"confidence\":0.99,\"model\":\"binomial\",\"lotSize\":null,\"n\":46051700}\n",
+ "stderr": ""
+}

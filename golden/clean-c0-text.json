@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "c0",
+  "--p",
+  "0.01",
+  "--confidence",
+  "0.99"
+ ],
+ "exit": 0,
+ "stdout": "c=0 sample size n = 459 (p 0.01, confidence 0.99, binomial)\n",
+ "stderr": ""
+}

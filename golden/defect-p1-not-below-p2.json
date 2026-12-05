@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "design",
+  "--p1",
+  "0.05",
+  "--p2",
+  "0.01"
+ ],
+ "exit": 2,
+ "stdout": "",
+ "stderr": "error: p1 must be less than p2, got p1=0.05, p2=0.01\n"
+}

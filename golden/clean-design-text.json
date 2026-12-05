@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "design",
+  "--p1",
+  "0.005",
+  "--p2",
+  "0.03"
+ ],
+ "exit": 0,
+ "stdout": "plan n = 221, c = 3 (binomial)\nPa at p1 0.005 = 0.974241 (needs >= 0.95)\nPa at p2 0.03 = 0.099700 (needs <= 0.1)\n",
+ "stderr": ""
+}
