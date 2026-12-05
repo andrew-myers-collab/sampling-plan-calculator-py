@@ -1,5 +1,7 @@
 # Sampling plan calculator (Python)
 
+[![ci](https://github.com/andrew-myers-collab/sampling-plan-calculator-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sampling-plan-calculator-py/actions/workflows/ci.yml)
+
 Quality engineers often pick an attribute sampling plan from a printed table without seeing what protection the plan gives at the quality levels that matter. This tool calculates single sampling plans from binomial, Poisson, and hypergeometric math. It gives the sample size for an accept-on-zero (c=0) plan, a two-point plan design, the operating characteristic (OC) curve, and the AQL, indifference, and LTPD points of any plan. This is a Python port of `sampling-plan-calculator` (JavaScript). It uses the standard library only.
 
 ## Quick start
